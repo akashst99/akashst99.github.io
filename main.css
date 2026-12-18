@@ -1,0 +1,562 @@
+/* ---------- Reset and base ---------- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: "Poppins", sans-serif;
+  background-color: #f1f9ff;
+  color: #1b1b1b;
+
+  /* Leave room for the fixed footer */
+}
+
+/* ---------- Navigation ---------- */
+.main-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 3.2rem;
+}
+
+.title-name {
+  font-family: "Sofia", sans-serif;
+  font-size: 6rem;
+  line-height: 1;
+  margin: 0.8rem 0;
+}
+
+.main-navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.main-navbar li {
+  padding: 2.5rem;
+}
+
+.main-navbar li:last-child {
+  padding-right: 0;
+}
+
+.main-navbar a {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+}
+
+.main-navbar a:hover {
+  color: #2a8fbd;
+}
+
+/* ---------- Home section ---------- */
+.hero {
+  padding: 8rem 3.2rem;
+}
+
+.bio-container {
+  display: flex;
+  align-items: center;
+  gap: 4.8rem;
+}
+
+.bio {
+  flex: 1;
+}
+
+#greeting-title {
+  font-size: 4.4rem;
+  margin-bottom: 1.6rem;
+}
+
+#greeting-paragraph {
+  font-size: 2rem;
+  max-width: 58rem;
+}
+
+.img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.img img {
+  width: 100%;
+  max-width: 45rem;
+  height: auto;
+  border-radius: 15%;
+  box-shadow: 0 2rem 4rem rgba(42, 143, 189, 0.25);
+}
+
+/* ---------- Projects section ---------- */
+.projects-section {
+  padding: 8rem 3.2rem 12rem;
+}
+
+#section-title {
+  text-align: center;
+  font-size: 4.8rem;
+  margin-bottom: 4.8rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4.8rem;
+  max-width: 110rem;
+  margin: 0 auto;
+}
+
+.project-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.project-icon {
+  font-size: 8rem;
+  color: #3a3a3a;
+  margin-bottom: 1.6rem;
+}
+
+/* Green icon for the last project */
+.project-link:last-child .project-icon {
+  color: #7fb236;
+}
+
+.project-card {
+  width: 100%;
+  min-height: 30rem;
+  padding: 2.4rem;
+  border-radius: 2.8rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-card h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.project-card p {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  margin-bottom: 2.4rem;
+}
+
+.pawsitive {
+  background-color: lightblue;
+}
+
+.plantify {
+  background-color: lightgreen;
+}
+
+.project-link:hover .project-card {
+  transform: translateY(-0.6rem);
+  box-shadow: 0 1.6rem 3rem rgba(0, 0, 0, 0.2);
+}
+
+.tags {
+  list-style: none;
+
+  /* Keep the tags at the bottom of the card */
+  margin-top: auto;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+.tags li {
+  background-color: #c9ddf9;
+  border: 2px solid #1b1b1b;
+  border-radius: 99.9rem;
+  padding: 0.5rem 1.6rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 1rem 3.2rem;
+  box-sizing: border-box;
+}
+
+#footer-name {
+  margin: 0.5rem;
+}
+
+.icongroup a {
+  margin: 0.6rem;
+  color: black;
+}
+
+.icongroup a:last-child {
+  margin-right: 0;
+}
+
+.icongroup a:hover {
+  color: #2a8fbd;
+}
+
+
+/* ---------- Pawsitive ---------- */
+.pawsitive-content {
+  margin: 2rem;
+}
+.pawsitive-title {
+  font-size: 8rem;
+}
+.content-section {
+  margin-top: 3rem;
+}
+.content-section p,
+.content-section ul {
+  max-width: 70ch;
+  margin-left: 0;
+}
+p + p {
+  margin-top: 1rem;
+}
+.content-section,
+.highlight {
+  margin-left: 5rem;
+}
+
+.content-section .highlight {
+  margin-left: 0;
+}
+
+.section-title + p {
+  margin-top: 0;
+}
+.highlight {
+  margin-top: 2rem;
+  border-left: 0.5rem solid #4a90bf;
+  max-width: 50%;
+  padding: 1rem;
+  background-color: #e3f0f6;
+  margin-bottom: 2rem;
+  margin-left: -1.5rem;
+  border-radius: 0 0.8rem 0.8rem 0 ;
+}
+.highlight p {
+  max-width: none;
+  margin-left: 0;
+}
+
+.head {
+  padding-bottom: 1.5rem;
+  border-bottom: 4px solid #000;
+}
+
+.project-info {
+  padding: 1.5rem 0;
+  border-bottom: 2px solid #d5e0d3;
+}
+
+.project-info ul {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-info li {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+.section-title {
+  font-size: 3rem;
+  font-weight: bolder;
+  margin-top: 0; /* stops the default <p> margin from stacking */
+  margin-bottom: 0.75rem; /* about half the space above */
+}
+.credit {
+  font-size: 1.3rem;
+}
+ul {
+  padding-left: 1.5rem;
+   margin-bottom: 1rem;
+}
+.guide-figure {
+  margin: 2rem 0 0;
+}
+
+.guide-images {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.guide-images a {
+  flex: 1 1 300px;
+}
+
+.guide-images img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+
+.guide-figure figcaption {
+  margin-top: 0.5rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+/*Table for Pawsitive*/
+.compare-grid {
+  margin: 2rem 0;
+  border: 1px solid #b7c9d3;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.compare-row {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+}
+
+.compare-row + .compare-row {
+  border-top: 1px solid #b7c9d3;
+}
+
+.compare-cell {
+  padding: 0.9rem 1rem;
+  line-height: 1.4;
+}
+
+.compare-cell + .compare-cell {
+  border-left: 1px solid #b7c9d3;
+}
+
+/* Header row (Wag / Rover) */
+.compare-head {
+  background: #b4d7e3;
+  font-weight: 600;
+}
+
+.compare-corner {
+  background: #b4d7e3;
+}
+
+/* Left column labels */
+.compare-label {
+  background: #e3f0f6;
+  font-weight: 600;
+}
+
+/*works Cited*/
+
+.content-section p.source-note {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+}
+.source-note a {
+  color: #2a8fbd;
+}
+
+/*-------------Skils-----------*/
+.content-section .skill-list {
+  margin-left: -1rem;
+}
+.skill-list {
+  list-style: none;
+  padding: 1rem;
+  margin: 0 0 1rem 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem 2rem;
+  
+}
+.skill-list li {
+  padding-left: 1rem;
+  border-left: 3px solid #2f6f4e; /* swap for your accent color */
+  color: #1e293b;
+}
+
+.paw-list li {
+  border-left: 3px solid #2f346f;
+}
+
+@media (max-width: 600px) {
+  .skills-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+/* Phones: label becomes a full-width bar, Wag and Rover sit side by side */
+@media (max-width: 600px) {
+  .compare-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .compare-label {
+    grid-column: 1 / -1;
+    border-left: none;
+  }
+
+  .compare-corner {
+    display: none;
+  }
+
+  .compare-label + .compare-cell {
+    border-left: none;
+  }
+}
+
+/* ---------- Plantify ---------- */
+.plantify-content {
+  margin: 2rem;
+}
+.plantify-title {
+  font-size: 8rem;
+}
+.content-section {
+  margin-top: 3rem;
+}
+.content-section p,
+.content-section ul {
+  max-width: 70ch;
+  margin-left: 0;
+}
+p + p {
+  margin-top: 1rem;
+}
+
+.section-title + p {
+  margin-top: 0;
+}
+.plantify-intro{
+  font-style: italic;
+}
+.plantify-highlight{
+  border-left: 0.5rem solid #6aa84f;
+  background-color: #e4f5de;
+}
+.subhead{
+  font-weight: bold;
+}
+.event-photo {
+  margin: 1.5rem 0;
+}
+
+.event-photo img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 8px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.event-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  
+}
+.photo-lower{
+  object-position: center 0%;
+}
+.plant-seed{
+  border-bottom: 2px solid #d5e0d3;
+   padding-bottom: 1.5rem;
+}
+
+/*-----------GRID-----------*/
+
+/* Text and photo side by side */
+.event-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Remove the figure's default spacing */
+.event-grid .event-photo {
+  margin: 0;
+}
+
+/* Make the photo fit its column */
+.event-grid .event-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Stack text and photo on smaller screens */
+@media (max-width: 768px) {
+  .event-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- Mobile ---------- */
+@media only screen and (max-width: 700px) {
+  /* Smaller left and right spacing */
+  .main-navbar,
+  .hero,
+  .projects-section,
+  footer {
+    padding-left: 2.4rem;
+    padding-right: 2.4rem;
+  }
+
+  .main-navbar {
+    justify-content: center;
+  }
+
+  .main-navbar ul {
+    display: none;
+  }
+
+  .bio-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .img {
+    justify-content: center;
+  }
+
+  #greeting-title {
+    font-size: 3.2rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}
